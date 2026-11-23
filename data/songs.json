@@ -1,10 +1,24 @@
 {
-  "updated": "2026-11-16T15:22:43.609Z",
+  "updated": "2026-11-23T17:47:37.817Z",
   "source": "youtube",
   "playlistName": "TOP 50 PUNJABI SONGS 2026 (THIS WEEK)",
   "playlistId": "PLdSCVZbBP-Pw6YVFQwzSe5g_MmNgUn11m",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLdSCVZbBP-Pw6YVFQwzSe5g_MmNgUn11m",
   "tracks": [
+    {
+      "title": "Ashke (Music Video) Karan Aujla  | Mxrci  | Aujla Szn 1",
+      "artist": "Karan Aujla",
+      "youtubeId": "Pd1yGW_g2T8",
+      "albumArt": "https://i.ytimg.com/vi/Pd1yGW_g2T8/mqdefault.jpg",
+      "note": "Tap to listen on YouTube."
+    },
+    {
+      "title": "Shubh - Never Left (Official Music Video)",
+      "artist": "SHUBH",
+      "youtubeId": "zdz8swOQUqw",
+      "albumArt": "https://i.ytimg.com/vi/zdz8swOQUqw/mqdefault.jpg",
+      "note": "Tap to listen on YouTube."
+    },
     {
       "title": "Kath Lagda - Navaan Sandhu ft Dhanda Nyoliwala ( Official Music Video )",
       "artist": "Navaan Sandhu",
@@ -20,24 +34,10 @@
       "note": "Tap to listen on YouTube."
     },
     {
-      "title": "Jackpot (Official Video) Cheema Y | Gur Sidhu",
-      "artist": "Brown Town Music",
-      "youtubeId": "yM5APO87aNU",
-      "albumArt": "https://i.ytimg.com/vi/yM5APO87aNU/mqdefault.jpg",
-      "note": "Tap to listen on YouTube."
-    },
-    {
-      "title": "Headliner | Navaan Sandhu | Haakam ( Official Video ) Shimmy Shimmy",
-      "artist": "Navaan Sandhu",
-      "youtubeId": "GE6w7DRyqcM",
-      "albumArt": "https://i.ytimg.com/vi/GE6w7DRyqcM/mqdefault.jpg",
-      "note": "Tap to listen on YouTube."
-    },
-    {
-      "title": "CEO (Official Audio) Cheema Y | Gur Sidhu",
-      "artist": "Brown Town Music",
-      "youtubeId": "fHE2rqtF_n8",
-      "albumArt": "https://i.ytimg.com/vi/fHE2rqtF_n8/mqdefault.jpg",
+      "title": "TU HI A - Jack Love | Luv Sharma | Seera Buttar | GXZ",
+      "artist": "Jack Love",
+      "youtubeId": "ddzkVUICvak",
+      "albumArt": "https://i.ytimg.com/vi/ddzkVUICvak/mqdefault.jpg",
       "note": "Tap to listen on YouTube."
     }
   ]
