@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-15T01:09:58.981Z",
+  "updated": "2026-12-21T14:44:38.781Z",
   "source": "youtube",
   "playlistName": "TOP 50 PUNJABI SONGS 2026 (THIS WEEK)",
   "playlistId": "PLdSCVZbBP-Pw6YVFQwzSe5g_MmNgUn11m",
   "playlistUrl": "https://www.youtube.com/playlist?list=PLdSCVZbBP-Pw6YVFQwzSe5g_MmNgUn11m",
   "tracks": [
+    {
+      "title": "Luxury (Official Video) Cheema Y | Gur Sidhu | Punjabi Song 2026",
+      "artist": "Brown Town Music",
+      "youtubeId": "214_iL5BQrI",
+      "albumArt": "https://i.ytimg.com/vi/214_iL5BQrI/mqdefault.jpg",
+      "note": "Tap to listen on YouTube."
+    },
     {
       "title": "Ashke (Music Video) Karan Aujla  | Mxrci  | Aujla Szn 1",
       "artist": "Karan Aujla",
@@ -31,13 +38,6 @@
       "artist": "Karan Aujla",
       "youtubeId": "3j7bhOvW6jw",
       "albumArt": "https://i.ytimg.com/vi/3j7bhOvW6jw/mqdefault.jpg",
-      "note": "Tap to listen on YouTube."
-    },
-    {
-      "title": "TU HI A - Jack Love | Luv Sharma | Seera Buttar | GXZ",
-      "artist": "Jack Love",
-      "youtubeId": "ddzkVUICvak",
-      "albumArt": "https://i.ytimg.com/vi/ddzkVUICvak/mqdefault.jpg",
       "note": "Tap to listen on YouTube."
     }
   ]
